@@ -1,4 +1,4 @@
-Test
+# Billeder i Wiki #
 
 
 Klik i tekst felt hvor billede skal være og klik så som billedet viser:
