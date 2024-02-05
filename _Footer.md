@@ -1,1 +1,1 @@
-Footer
+May the wiki be with you!
