@@ -1,9 +1,9 @@
 Danish:
 
 Velkommen til Test wiki!
-- Vælg venligst fra menuen til højre.
+- Venligst vælg fra menuen ovenfor.
 
 English:
 
 Welcome to the Test wiki!
-- Kindly choose from the menu on the right.
+- Kindly choose from the menu abow.
